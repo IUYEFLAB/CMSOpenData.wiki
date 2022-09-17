@@ -19,6 +19,6 @@ If you wanted to delete one of the Docker containers, the command to use was doc
 CmsSw contains 2015 Run 2 data at AOD and miniAOD level.
 The scram b command is used to compile the edited code.
 The cmsRun command is used to run the code.
-<img width="718" alt="Ekran Resmi 2022-08-27 23 21 06" src="https://user-images.githubusercontent.com/93939758/190857267-18d3d1a4-2153-4b50-9ad5-df544cb7b554.png">
 
 **Important Note : ** If the computer you are using is a Macbook M1 chip, you will always get the following error at the end of this process. Unfortunately, there is no solution for this error for now, and the authorities recommend that you do this work on an Intel machine.
+<img width="718" alt="Ekran Resmi 2022-08-27 23 21 06" src="https://user-images.githubusercontent.com/93939758/190857267-18d3d1a4-2153-4b50-9ad5-df544cb7b554.png">
